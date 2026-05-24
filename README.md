@@ -55,12 +55,12 @@ Ongoing self-hosted cybersecurity and networking lab including:
 * Proxmox virtualization
 * Kali Linux
 * Windows Server / Active Directory
+* RHEL
+* TailscaleVPN
 * OpenWRT
-* Wazuh
 * OPNsense
 * VLAN segmentation
 * IDS/IPS testing
-* 
 
 ## Technical Skills
 
