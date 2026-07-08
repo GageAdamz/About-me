@@ -2,7 +2,7 @@
 A little bit about me 😊
 
 # Grayson Adams
-Cybersecurity and networking graduate with hands-on experience in networking, system administration, security operations, and infrastructure troubleshooting.
+Cybersecurity and networking graduate with hands-on experience in networking, system administration, security operations, and infrastructure troubleshooting. I have a passion for learning and pushing myself. I tend to thrive in any environment I am put in even when its uncomfortable. Outside of work I enjoy going to the gym, playing pickbleball, reading, home projects, and being outside. 
 
 ## Certifications
 * Cisco CCNA
